@@ -1,16 +1,14 @@
-## Hi there 👋
+Olá! 👋
 
-<!--
-**JoaoVitortech/JoaoVitortech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Me chamo João Vitor e sou um desenvolvedor em formação apaixonado por tecnologia e programação.
 
-Here are some ideas to get you started:
+💻 Desenvolvedor em formação
+🐛 Estudando HTML, CSS, JavaScript e Python
+🚀 Criando projetos para aprender e evoluir
+☕ Café, código e consistência
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![João stats](https://github-readme-stats.vercel.app/api?username=JoaoVitortech)](https://github.com/anuraghazra/github-readme-stats)
+
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoVitortech)](https://github.com/anuraghazra/github-readme-stats)
+
+Bem-vindo ao meu perfil!
